@@ -1,14 +1,14 @@
 ---
 name: rizful-wallet
 description: Pay and receive Bitcoin Lightning from a Rizful wallet, inside a spending budget the wallet enforces. For Lightning invoices, addresses and L402 APIs.
-version: 0.1.1
+version: 0.1.2
 author: Megalith
 license: MIT-0
 homepage: https://github.com/MegalithicBTC/rizful-skills
 required_environment_variables:
   - name: NWC_URL
     prompt: Rizful connection code (starts with nostr+walletconnect://)
-    help: In Rizful, open Menu, then NWC Codes. Give the agent its own vault and a code with a budget.
+    help: In Rizful, open Menu, then NWC Codes. Use a code with a budget.
     required_for: every wallet command
 metadata:
   openclaw:
